@@ -133,4 +133,5 @@ with gr.Blocks(title="Synthetic Dataset Studio", theme=gr.themes.Soft()) as demo
         outputs=[status, summary, preview, csv_file, json_file]
     )
 
-demo.launch()
+if __name__ == "__main__":
+    demo.launch()

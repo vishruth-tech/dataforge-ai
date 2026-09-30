@@ -84,7 +84,6 @@ Negative Reviews: {negative_count}
     dataset = json.loads(
         response.choices[0].message.content
     )
-    print(dataset)
 
     errors = validate_dataset(
     dataset,

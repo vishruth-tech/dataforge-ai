@@ -58,7 +58,7 @@ Download as CSV or JSON instantly
 | Tool | Purpose |
 |---|---|
 | Python | Core language |
-| Groq API + llama-3.3-70b | Ultra-fast LLM inference |
+| Groq API (`openai/gpt-oss-120b`) | Ultra-fast LLM inference |
 | OpenAI SDK | API client (pointed at Groq) |
 | Gradio | Browser-based UI |
 | Pandas | Data preview and table rendering |
