@@ -123,6 +123,18 @@ Input: `customer_reviews` → `iPhone 16` → `20 records` → `random`
 
 ---
 
+## 📊 Validation & Latency Benchmark
+
+Evaluated live across all **4 supported dataset schemas** (10 records per batch, `openai/gpt-oss-120b` via Groq JSON mode, verified by `python eval_validation.py`):
+
+| Metric | Result |
+|---|---|
+| **Schema Validation Pass Rate** (`validator.py`) | **4 / 4 (100.0%)** |
+| **Record Uniqueness** | **40 / 40 (100.0%)** |
+| **Mean Generation Latency (10 records)** | **3.95s** |
+
+---
+
 ## 💡 What This Project Demonstrates
 
 - Prompt engineering for structured, consistent JSON output
