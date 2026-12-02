@@ -1,5 +1,7 @@
 # ⚡ DataForge AI
 
+> 🌐 **Live Demo:** [dataforge-ai-6te5.onrender.com](https://dataforge-ai-6te5.onrender.com) *(Free tier may take ~30–50s to wake on first load)*
+
 Generate realistic, production-ready synthetic datasets in seconds — powered by Groq's ultra-fast LLM inference and a clean Gradio interface.
 
 ---
@@ -150,7 +152,6 @@ Evaluated live across all **4 supported dataset schemas** (10 records per batch,
 ## 🔮 Future Improvements
 
 - Add streaming so users see progress during generation
-- Deploy to HuggingFace Spaces for a live public link
 - Add caching so repeated requests return instantly
 - Support more dataset types (e-commerce, healthcare, finance)
 - Add data quality scoring per generated record
